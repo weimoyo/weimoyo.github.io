@@ -1,0 +1,32 @@
+.photo-album-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 360px), 1fr));
+  gap: 28px;
+  margin: 28px 0;
+}
+#article-container .photo-album-card {
+  display: block;
+  overflow: hidden;
+  border: 1px solid var(--light-grey, #e8e8e8);
+  border-radius: 12px;
+  color: var(--font-color);
+  text-decoration: none;
+  transition: box-shadow .2s;
+}
+#article-container .photo-album-card:hover,
+#article-container .photo-album-card:focus-visible {
+  box-shadow: 0 8px 28px rgba(0, 0, 0, .15);
+}
+#article-container .photo-album-card > img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0;
+  border-radius: 0;
+}
+.photo-album-copy { padding: 22px 24px; }
+#article-container .photo-album-copy h3 { margin: 8px 0; }
+#article-container .photo-album-copy p { margin: 0 0 12px; }
+.photo-album-meta { color: var(--font-color); opacity: .7; font-size: .9em; }
+.photo-album-enter, .photo-album-back { color: var(--theme-color, #49b1f5); }
+.photo-album-story { margin-bottom: 32px; }
